@@ -11,10 +11,8 @@ I use Arch, by the way ();
 I use Hyprland, by the way ();
 
 ## Stats
-![Stats-contribution](https://github-readme-stats-phi-lovat-15.vercel.app/api?username=remyhuang03&show_icons=true&count_private=true&theme=github_dark)
-![Stats-lang](https://github-readme-stats-phi-lovat-15.vercel.app/api/top-langs/?username=remyhuang03&layout=compact&theme=dark)
-
-<!--![TopLang](https://github-readme-stats.vercel.app/api/top-langs?username=remyhuang03&show_icons=true&layout=compact&theme=github_dark)-->
+![Stats-contribution](./profile/stats.svg)
+![Stats-lang](./profile/top-langs.svg)
 
 ## Preferred Tech Stacks
 - AI products
